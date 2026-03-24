@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <!-- RESPONSIVO -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- PWA / APP -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- COR DO APP -->
+    <meta name="theme-color" content="#3B2507" />
+
+    <title>ADMIBA – Assembleia de Deus Ministério Barão do Amapá</title>
+
+    <!-- FONTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lato&display=swap" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="img-icones/imagem_12px.png" type="image/png">
+</head>
+
+<body>
+
+    <!-- TOP NAV (desktop) -->
+    <nav class="top-nav">
+        <img src="img-icones/logo_32px.png" alt="">
+        <div class="top-nav-logo">ADMIBA</div>
+        <ul class="top-nav-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#programacao">Programação</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- BOTTOM NAV (mobile) -->
+    <nav class="bottom-nav">
+        <a href="#sobre" class="nav-tab">
+            <span class="nav-icon"></span>Sobre
+        </a>
+        <a href="#programacao" class="nav-tab">
+            <span class="nav-icon"></span>Agenda
+        </a>
+        <a href="#localizacao" class="nav-tab">
+            <span class="nav-icon"></span>Local
+        </a>
+        <a href="#contato" class="nav-tab">
+            <span class="nav-icon"></span>Contato
+        </a>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-cross"><img src="img-icones/logo_64px.png" alt=""></div>
+        <h1>Bem-vindo à<br><span>ADMIBA</span></h1>
+        <p class="hero-sub">Assembleia de Deus · Ministério Barão do Amapá</p>
+        <p class="hero-sub" style="margin-top:0.2rem; font-size:0.68rem; opacity:0.7;">Bairro Amapá · Duque de Caxias –
+            RJ</p>
+        <blockquote class="hero-verse">
+            "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê
+            não pereça, mas tenha a vida eterna."
+            <cite>João 3:16</cite>
+        </blockquote>
+        <div class="hero-btns">
+            <a href="#programacao" class="hero-btn">📅 Ver Programação</a>
+            <a href="#contato" class="hero-btn outline">💬 Fale Conosco</a>
+        </div>
+        <br><br><br>
+        <div class="scroll-indicator">
+            <span>Rolar</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <div class="container">
+            <div class="sobre-layout">
+                <div class="sobre-img reveal">
+                    <img src="https://images.unsplash.com/photo-1473177104440-ffee2f376098?w=800&q=80"
+                        alt="Interior da Igreja" />
+                </div>
+                <div class="sobre-text reveal">
+                    <span class="section-label">Quem Somos</span>
+                    <h2 class="section-title">Uma Igreja que<br>acolhe e transforma</h2>
+                    <div class="divider"></div>
+                    <p>A <strong>ADMIBA – Assembleia de Deus Ministério Barão do Amapá</strong> é uma comunidade cristã
+                        localizada no coração do bairro Amapá, em Duque de Caxias - RJ. Somos uma família unida pela fé,
+                        pelo amor ao próximo e pelo compromisso com a Palavra de Deus.</p>
+                    <p>Nossa missão é levar o Evangelho a cada vida, cultivando uma comunidade de adoração, discipulado
+                        e serviço. Aqui você encontrará um lugar de acolhimento, oração e crescimento espiritual.</p>
+                    <div class="valores">
+                        <div class="valor">
+                            <strong>🙏 Fé</strong>
+                            <span>Fundados na Palavra de Deus</span>
+                        </div>
+                        <div class="valor">
+                            <strong>❤️ Amor</strong>
+                            <span>Servindo ao próximo</span>
+                        </div>
+                        <div class="valor full">
+                            <strong>✨ Esperança</strong>
+                            <span>Vida transformada em Cristo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMAÇÃO -->
+    <section id="programacao">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Agenda</span>
+                <h2 class="section-title light">Programação Semanal</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="prog-list">
+                <div class="prog-item reveal" onclick="toggleProg(this)">
+                    <div class="prog-header">
+                        <span class="prog-emoji">☀️</span>
+                        <div class="prog-header-info">
+                            <div class="prog-day-label">Domingo</div>
+                            <div class="prog-name-label">Escola Bíblica</div>
+                        </div>
+                        <div class="prog-time-label">17h30</div>
+                        <span class="prog-chevron">▼</span>
+                    </div>
+                    <div class="prog-body">
+                        <p>Estudo aprofundado da Bíblia para todas as idades, com turmas por faixa etária.</p>
+                    </div>
+                </div>
+                <div class="prog-item reveal" onclick="toggleProg(this)">
+                    <div class="prog-header">
+                        <span class="prog-emoji">🕊️</span>
+                        <div class="prog-header-info">
+                            <div class="prog-day-label">Domingo</div>
+                            <div class="prog-name-label">Culto de Adoração</div>
+                        </div>
+                        <div class="prog-time-label">19h00</div>
+                        <span class="prog-chevron">▼</span>
+                    </div>
+                    <div class="prog-body">
+                        <p>Louvor, adoração e pregação poderosa da Palavra de Deus. Venha com sua família!</p>
+                    </div>
+                </div>
+                <div class="prog-item reveal" onclick="toggleProg(this)">
+                    <div class="prog-header">
+                        <span class="prog-emoji">🍞</span>
+                        <div class="prog-header-info">
+                            <div class="prog-day-label">Segundo Domingo do mês</div>
+                            <div class="prog-name-label">Culto de Santa Ceia</div>
+                        </div>
+                        <div class="prog-time-label">09h00</div>
+                        <span class="prog-chevron">▼</span>
+                    </div>
+                    <div class="prog-body">
+                        <p>Culto especial com celebração da Ceia do Senhor. Momento solene e edificante.</p>
+                    </div>
+                </div>
+                <div class="prog-item reveal" onclick="toggleProg(this)">
+                    <div class="prog-header">
+                        <span class="prog-emoji">👨‍👩‍👧</span>
+                        <div class="prog-header-info">
+                            <div class="prog-day-label">Segunda-feira</div>
+                            <div class="prog-name-label">Casados para Sempre</div>
+                        </div>
+                        <div class="prog-time-label">19h30</div>
+                        <span class="prog-chevron">▼</span>
+                    </div>
+                    <div class="prog-body">
+                        <p>Curso voltado para Casais.</p>
+                    </div>
+                </div>
+                <div class="prog-item reveal" onclick="toggleProg(this)">
+                    <div class="prog-header">
+                        <span class="prog-emoji">🙏</span>
+                        <div class="prog-header-info">
+                            <div class="prog-day-label">Terça-feira</div>
+                            <div class="prog-name-label">Culto da Palavra</div>
+                        </div>
+                        <div class="prog-time-label">19h00</div>
+                        <span class="prog-chevron">▼</span>
+                    </div>
+                    <div class="prog-body">
+                        <p>Momento especial de intercessão e comunhão em oração. Traga seus pedidos ao Senhor.</p>
+                    </div>
+                </div>
+                <div class="prog-item reveal" onclick="toggleProg(this)">
+                    <div class="prog-header">
+                        <span class="prog-emoji">🔥</span>
+                        <div class="prog-header-info">
+                            <div class="prog-day-label">Quarta-Feira</div>
+                            <div class="prog-name-label">Ensaio Ministério de Louvor</div>
+                        </div>
+                        <div class="prog-time-label">20h00</div>
+                        <span class="prog-chevron">▼</span>
+                    </div>
+                    <div class="prog-body">
+                        <p><Em>Ensaio Ministério de Louvor.</Em></p>
+                    </div>
+                </div>
+            </div>
+            <p class="prog-note">* Programação sujeita a alterações. Confirme pelo WhatsApp.</p>
+        </div>
+    </section>
+
+    <!-- VERSÍCULO -->
+    <section id="versiculo">
+        <blockquote class="vers-quote reveal">
+            "Não vos conformeis com este século, mas transformai-vos pela renovação do vosso entendimento, para que
+            experimenteis qual seja a boa, agradável e perfeita vontade de Deus."
+        </blockquote>
+        <p class="vers-ref reveal">Romanos 12:2</p>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Onde Estamos</span>
+                <h2 class="section-title">Venha nos Visitar</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="loc-layout">
+                <div class="loc-info reveal">
+                    <div class="loc-item">
+                        <div class="loc-icon">📍</div>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>R. Vera, 26 - Parque Barao do Amapa, Duque de Caxias - RJ, 25235-480</p>
+                        </div>
+                    </div>
+                    <div class="loc-item">
+                        <div class="loc-icon">🕐</div>
+                        <div>
+                            <h4>Horários de Culto</h4>
+                            <p>Dom: 19h00<br>Ter: 19h00</p>
+                        </div>
+                    </div>
+                    <div class="loc-item">
+                        <div class="loc-icon">🚌</div>
+                        <div>
+                            <h4>Como Chegar</h4>
+                            <p>Fácil acesso pelo transporte público. Entre em contato para informações do trajeto.</p>
+                        </div>
+                    </div>
+                    <a class="dir-btn" href="https://maps.app.goo.gl/vvd69LK5izbghaGY7"
+                        target="_blank">
+                        🗺️ Abrir no Google Maps
+                    </a>
+                </div>
+                <div class="map-frame reveal">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.4073189223463!2d-43.36194322545765!3d-22.675876129657897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x996e7834a78bb1%3A0xd16d670b847ae4a5!2sADMIBA%20-%20Templo%20Central!5e0!3m2!1spt-BR!2sbr!4v1774298877440!5m2!1spt-BR!2sbr"
+                        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Fale Conosco</span>
+                <h2 class="section-title light">Contato & Redes Sociais</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contato-list">
+                <a class="contato-item reveal" href="https://wa.me/" target="_blank">
+                    <img src="img-icones/whatsapp.png" alt="icone">
+                    <div class="contato-item-info">
+                        <div class="contato-item-title">WhatsApp</div>
+                        <div class="contato-item-sub">Venha participar do nosso grupo!</div>
+                    </div>
+                    <span class="contato-item-arrow">›</span>
+                </a>
+                <a class="contato-item reveal" href="https://www.instagram.com/admibaoficial/" target="_blank">
+                    <img src="img-icones/instagram.png" alt="icone">
+                    <div class="contato-item-info">
+                        <div class="contato-item-title">Instagram</div>
+                        <div class="contato-item-sub">@admibaoficial</div>
+                    </div>
+                    <span class="contato-item-arrow">›</span>
+                </a>
+                <a class="contato-item reveal" href="https://www.facebook.com/ADMIBA" target="_blank">
+                    <img src="img-icones/facebook.png" alt="icone">
+                    <div class="contato-item-info">
+                        <div class="contato-item-title">Facebook</div>
+                        <div class="contato-item-sub">ADMIBA Amapá</div>
+                    </div>
+                    <span class="contato-item-arrow">›</span>
+                </a>
+                <a class="contato-item reveal" href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#drafts?compose=CllgCJvnJszrCKKBxjlKLBFGnvMbSMvvMSbHZqgsFDBSVNwwKfGFLjjQRswCKbscXPQsTLKXDVV">
+                    <img src="img-icones/gmail.png" alt="icone">
+                    <div class="contato-item-info">
+                        <div class="contato-item-title">E-mail</div>
+                        <div class="contato-item-sub">admiba.amapa@gmail.com</div>
+                    </div>
+                    <span class="contato-item-arrow">›</span>
+                </a>
+            </div>
+            <div class="oracao-box reveal">
+                <p>Tem algum pedido de oração ou quer saber mais sobre nossa igreja?<br>
+                    <strong>Estamos aqui para você. ✝ Deus abençoe!</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 <span>ADMIBA</span><br>Assembleia de Deus Ministério Barão do Amapá<br>Duque de Caxias – RJ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
